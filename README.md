@@ -121,7 +121,6 @@ than performance.
 
 ## License
 
-The MIT License (MIT)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
-This is a heavily modified fork of [fpd.Decimal](https://github.com/oguzbilgic/fpd), which was also released under the MIT License.
-# decimal
+Original modifications and additions in this repository are licensed under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE). Portions derived from upstream projects remain under the MIT License; see [LICENSE-MIT](LICENSE-MIT) and [NOTICE](NOTICE).

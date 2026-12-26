@@ -1,0 +1,6 @@
+Portions of this repository are derived from upstream projects whose copyright
+and MIT License notices are preserved in LICENSE-MIT (including shopspring/decimal,
+Copyright (c) 2015 Spring, Inc., and fpd.Decimal, https://github.com/oguzbilgic/fpd).
+
+Original additions and modifications in this repository are licensed under the
+MIT + No Capture License (MITNC-1.1); see LICENSE.
